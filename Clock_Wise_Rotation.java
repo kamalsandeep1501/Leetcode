@@ -26,6 +26,6 @@ public class Clock_Wise_Rotation {
         rotate(arr, k, n-1);
         for(int i=0;i<arr.length;i++){
             System.out.print(arr[i] +" ");
-        }
+        } 
     }
 }

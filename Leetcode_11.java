@@ -16,8 +16,8 @@ public class Leetcode_11 {
                 right--;
             }
         }
-        System.out.println(maxArea);
         
+        System.out.println(maxArea);
     }
     
 }
